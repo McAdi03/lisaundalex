@@ -110,6 +110,50 @@
 			#rsvp-thanks{max-width:752px;margin:0 auto;padding:2.6rem 1.5rem;background:var(--creme-d);border:1px solid var(--sand);border-radius:120px 120px 18px 18px;text-align:center;outline:none}
 			#rsvp-thanks h3{font-size:2rem;margin-bottom:.6rem}
 			#rsvp-thanks a{color:var(--bordeaux)}
+			/* Formatierung der Speisen */
+
+.dish .dish-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--bordeaux);
+    margin-bottom: .4rem;
+}
+
+.dish .dish-ingredients {
+    font-size: .9rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--text);
+}
+
+.dish {
+    padding: 1.2rem 0;
+}
+
+.dish .tag {
+    margin-top: .6rem;
+}
+
+.menu-card h3 {
+    font-size: 2rem;
+    margin-bottom: .6rem;
+}
+
+@media (max-width: 560px) {
+    .dish .dish-name {
+        font-size: 1.35rem;
+    }
+
+    .dish .dish-ingredients {
+        font-size: .85rem;
+    }
+
+    .menu-card {
+        padding: 1.3rem 1rem;
+    }
+}
 		</style>
 	</head>
 	<body>
@@ -290,7 +334,7 @@
 						</span>
 						<span class="form-radio-item" style="clear:left">
 							<span class="dragger-item"></span>
-							<input type="radio" class="form-radio validate[required]" id="input_8_2" name="q8_deineVorspeise" aria-labelledby="label_input_8_2" value="Hähnchen" />
+							<input type="radio" class="form-radio validate[required]" id="input_8_2" name="q8_deineVorspeise" aria-labelledby="label_input_8_2" value="Garnele" />
 							<label aria-hidden="true" id="label_input_8_2" for="input_8_2">Garnele</label>
 						</span>
 						<span class="form-radio-item" style="clear:left">
@@ -304,10 +348,10 @@
 			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_9"><span class="form-label form-label-top form-label-auto" id="label_9"> Dein Hauptgericht<span class="form-required" aria-hidden="true">*</span> </span>
 				<div id="cid_9" class="form-input-wide jf-required" data-layout="full"><div class="form-single-column" role="radiogroup" aria-required="true" aria-labelledby="label_9" data-component="radio"><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_9_0" name="q9_deinHauptgericht" aria-labelledby="label_input_9_0" value="Veggie" /><label aria-hidden="true" id="label_input_9_0" for="input_9_0">Veggie</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_9_1" name="q9_deinHauptgericht" aria-labelledby="label_input_9_1" value="Rind" /><label aria-hidden="true" id="label_input_9_1" for="input_9_1">Rind</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_9_2" name="q9_deinHauptgericht" aria-labelledby="label_input_9_2" value="Hähnchen" /><label aria-hidden="true" id="label_input_9_2" for="input_9_2">Hähnchen</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_9_3" name="q9_deinHauptgericht" aria-labelledby="label_input_9_3" value="Kein Hauptgericht" /><label aria-hidden="true" id="label_input_9_3" for="input_9_3">Kein Hauptgericht</label></span></div></div>
 			  </li>
-			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_fullname" id="id_15"><label class="form-label form-label-top form-label-auto" id="label_15" for="first_15"> Name Begleitung<span class="form-required" aria-hidden="true">*</span> </label>
+			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_fullname" id="id_15"><label class="form-label form-label-top form-label-auto" id="label_15" for="first_15"> Name deiner Begleitung<span class="form-required" aria-hidden="true">*</span> </label>
 				<div id="cid_15" class="form-input-wide jf-required" data-layout="full"><div aria-labelledby="label_15" role="group" data-wrapper-react="true"><span class="form-sub-label-container" style="vertical-align:top" data-input-type="first"><input type="text" id="first_15" name="q15_nameBegleitung[first]" class="form-textbox validate[required]" data-defaultvalue="" autoComplete="section-input_15 given-name" size="10" data-component="first" aria-labelledby="sublabel_15_first" required="" value="" /><label class="form-sub-label" for="first_15" id="sublabel_15_first" style="min-height:13px">Vorname</label></span><span class="form-sub-label-container" style="vertical-align:top" data-input-type="last"><input type="text" id="last_15" name="q15_nameBegleitung[last]" class="form-textbox validate[required]" data-defaultvalue="" autoComplete="section-input_15 family-name" size="15" data-component="last" aria-labelledby="sublabel_15_last" required="" value="" /><label class="form-sub-label" for="last_15" id="sublabel_15_last" style="min-height:13px">Nachname</label></span></div></div>
 			  </li>
-			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_10"><span class="form-label form-label-top form-label-auto" id="label_10"> Vorspeise Begleitung<span class="form-required" aria-hidden="true">*</span> </span>
+			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_10"><span class="form-label form-label-top form-label-auto" id="label_10"> Vorspeise deiner Begleitung<span class="form-required" aria-hidden="true">*</span> </span>
 				<div id="cid_10" class="form-input-wide jf-required" data-layout="full">
 					<div class="form-single-column" role="radiogroup" aria-required="true" aria-labelledby="label_10" data-component="radio">
 					<span class="form-radio-item" style="clear:left">
@@ -333,14 +377,14 @@
 					</div>
 				</div>
 			  </li>
-			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_11"><span class="form-label form-label-top form-label-auto" id="label_11"> Hauptgericht Begleitung<span class="form-required" aria-hidden="true">*</span> </span>
+			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_11"><span class="form-label form-label-top form-label-auto" id="label_11"> Hauptgericht deiner Begleitung<span class="form-required" aria-hidden="true">*</span> </span>
 				<div id="cid_11" class="form-input-wide jf-required" data-layout="full"><div class="form-single-column" role="radiogroup" aria-required="true" aria-labelledby="label_11" data-component="radio"><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_11_0" name="q11_hoofdgerechtVoor11" aria-labelledby="label_input_11_0" value="Veggie" /><label aria-hidden="true" id="label_input_11_0" for="input_11_0">Veggie</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_11_1" name="q11_hoofdgerechtVoor11" aria-labelledby="label_input_11_1" value="Rind" /><label aria-hidden="true" id="label_input_11_1" for="input_11_1">Rind</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_11_2" name="q11_hoofdgerechtVoor11" aria-labelledby="label_input_11_2" value="Hähnchen" /><label aria-hidden="true" id="label_input_11_2" for="input_11_2">Hähnchen</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_11_3" name="q11_hoofdgerechtVoor11" aria-labelledby="label_input_11_3" value="Kein Hauptgericht" /><label aria-hidden="true" id="label_input_11_3" for="input_11_3">Kein Hauptgericht</label></span></div></div>
 			  </li>
-			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_fullname" id="id_16"><label class="form-label form-label-top form-label-auto" id="label_16" for="first_16"> Weitere Person<span class="form-required" aria-hidden="true">*</span> </label>
+			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_fullname" id="id_16"><label class="form-label form-label-top form-label-auto" id="label_16" for="first_16"> Name deiner zweiten Begleitung <span class="form-required" aria-hidden="true">*</span> </label>
 				<div id="cid_16" class="form-input-wide jf-required" data-layout="full"><div aria-labelledby="label_16" role="group" data-wrapper-react="true"><span class="form-sub-label-container" style="vertical-align:top" data-input-type="first"><input type="text" id="first_16" name="q16_weiterePerson[first]" class="form-textbox validate[required]" data-defaultvalue="" autoComplete="section-input_16 given-name" size="10" data-component="first" aria-labelledby="sublabel_16_first" required="" value="" /><label class="form-sub-label" for="first_16" id="sublabel_16_first" style="min-height:13px">Vorname</label></span><span class="form-sub-label-container" style="vertical-align:top" data-input-type="last"><input type="text" id="last_16" name="q16_weiterePerson[last]" class="form-textbox validate[required]" data-defaultvalue="" autoComplete="section-input_16 family-name" size="15" data-component="last" aria-labelledby="sublabel_16_last" required="" value="" /><label class="form-sub-label" for="last_16" id="sublabel_16_last" style="min-height:13px">Nachname</label></span></div></div>
 			  </li>
 			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_12">
-				  <span class="form-label form-label-top form-label-auto" id="label_12"> Vorspeise weitere Person
+				  <span class="form-label form-label-top form-label-auto" id="label_12"> Vorspeise deiner zweiten Begleitung
 					  <span class="form-required" aria-hidden="true">*</span> 
 				  </span>
 				<div id="cid_12" class="form-input-wide jf-required" data-layout="full">
@@ -368,7 +412,7 @@
 					</div>
 				</div>
 			  </li>
-			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_13"><span class="form-label form-label-top form-label-auto" id="label_13"> Hauptgericht weitere Person<span class="form-required" aria-hidden="true">*</span> </span>
+			  <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_radio" id="id_13"><span class="form-label form-label-top form-label-auto" id="label_13"> Hauptgericht deiner zweiten Begleitung<span class="form-required" aria-hidden="true">*</span> </span>
 				<div id="cid_13" class="form-input-wide jf-required" data-layout="full"><div class="form-single-column" role="radiogroup" aria-required="true" aria-labelledby="label_13" data-component="radio"><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_13_0" name="q13_hoofdgerechtVoor13" aria-labelledby="label_input_13_0" value="Veggie" /><label aria-hidden="true" id="label_input_13_0" for="input_13_0">Veggie</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_13_1" name="q13_hoofdgerechtVoor13" aria-labelledby="label_input_13_1" value="Rind" /><label aria-hidden="true" id="label_input_13_1" for="input_13_1">Rind</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_13_2" name="q13_hoofdgerechtVoor13" aria-labelledby="label_input_13_2" value="Hähnchen" /><label aria-hidden="true" id="label_input_13_2" for="input_13_2">Hähnchen</label></span><span class="form-radio-item" style="clear:left"><span class="dragger-item"></span><input type="radio" class="form-radio validate[required]" id="input_13_3" name="q13_hoofdgerechtVoor13" aria-labelledby="label_input_13_3" value="Kein Hauptgericht" /><label aria-hidden="true" id="label_input_13_3" for="input_13_3">Kein Hauptgericht</label></span></div></div>
 			  </li>
 			  <li class="form-line form-field-hidden" style="display:none;" data-type="control_textarea" id="id_5"><label class="form-label form-label-top form-label-auto" id="label_5" for="input_5"> Gibt es besondere Essenswünsche oder Unverträglichkeiten? </label>
